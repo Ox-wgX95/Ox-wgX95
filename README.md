@@ -10,7 +10,7 @@ Focused on developing, testing, and deploying secure, gas-efficient smart contra
 
 - **Smart Contract Architecture:** Modular system design in **Solidity**, strict adherence to CEI (Checks-Effects-Interactions) patterns, custom errors, storage packing, and low-level gas optimizations.
 - **Security & Testing:** Multi-layered verification workflows in **Foundry**, including unit/integration tests, stateless & stateful fuzzing (invariant testing), and mainnet fork simulations.
-- **Deployment & Tooling:** Deterministic multi-chain deployments, automated contract verification, and reproducible CLI wf using Solidity scripts , Makefile, and Bash.
+- **Deployment & Tooling:** Deterministic multi-chain deployments, automated contract verification using Solidity scripts , Makefile, and Bash.
 - **Protocol Integrations:** Building around decentralized oracle infrastructure (**Chainlink** Price Feeds, VRF, Automation) and extending core token standards (ERC-20, ERC-721, ERC-4626).
 
 ---
