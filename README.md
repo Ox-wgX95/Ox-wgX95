@@ -1,30 +1,28 @@
-# ⛏️ Ox-wgX95 🛡️
+# ⛏️0x-wgX95
 
-### ⚒️ AI Automation Engineer | LLM Workflows & Agentic Systems 🌿
+**Smart Contract Engineer | Solidity & EVM Protocol Development**
 
-![Python](https://img.shields.io/badge/PYTHON-3.11%2B-blue?style=for-the-badge&logo=python&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-AUTOMATION-orange?style=for-the-badge&logo=n8n&logoColor=white)
-![LLM Integrations](https://img.shields.io/badge/AI-CLAUDE%20%7C%20OPENAI%20%7C%20GEMINI-purple?style=for-the-badge)
-![Docker](https://img.shields.io/badge/DOCKER-DEPLOYED-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+Focused on developing, testing, and deploying secure, gas-efficient smart contracts across EVM-compatible networks using Solidity and deterministic Foundry pipelines.
 
 ---
 
-### 🗡️ About Me
+### ⚙️ Core 
 
-AI Automation Engineer passionate about constructing high-efficiency workflows and AI-driven infrastructure. I design and implement autonomous agents, custom RAG pipelines, and automated integrations (n8n + Python) that eliminate manual workload for businesses.
-
-| *"Dig, Fight, Explore, Build!"* — now engineering AI solutions.
-
-* ⚔️ Building **AI-driven Automation Workflows** with **n8n**, **Python**, and **LLM APIs** (Claude, OpenAI, Gemini)
-* 🔮 Developing custom **Multi-Agent Systems** & **RAG pipelines** for business knowledge bases
-* 👾 Architecting robust **Telegram Bots (aiogram 3)** connected to external services & databases
-* 📦 Containerizing and deploying scalable projects via **Docker**
+- **Smart Contract Architecture:** Modular system design in **Solidity**, strict adherence to CEI (Checks-Effects-Interactions) patterns, custom errors, storage packing, and low-level gas optimizations.
+- **Security & Testing:** Multi-layered verification workflows in **Foundry**, including unit/integration tests, stateless & stateful fuzzing (invariant testing), and mainnet fork simulations.
+- **Deployment & Tooling:** Deterministic multi-chain deployments, automated contract verification, and reproducible CLI wf using Solidity scripts , Makefile, and Bash.
+- **Protocol Integrations:** Building around decentralized oracle infrastructure (**Chainlink** Price Feeds, VRF, Automation) and extending core token standards (ERC-20, ERC-721, ERC-4626).
 
 ---
 
-### ⛏️ Tech Stack — Crafting Materials
+### 🛠️ Technical Stack
 
-* **Languages & Core:** Python 3.11+, Asyncio, SQL
-* **AI & Automation:** n8n, LangChain, OpenAI API, Anthropic Claude API, Google Gemini SDK
-* **Bot & Web Dev:** aiogram 3, FastAPI, REST APIs, Webhooks
-* **Data & Deployment:** Docker, PostgreSQL, SQLite, Redis
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Smart Contracts** | Solidity, EVM Internals, Yul (Inline Assembly), OpenZeppelin, Chainlink |
+| **Testing & Tooling** | Foundry, Hardhat, Invariant/Fuzz Testing, Fork Testing |
+| **Infrastructure & RPC** | Git, Linux, Bash, Makefile, Alchemy / Infura RPCs, Etherscan Verification |
+| **Additional / Scripting** | Python (Web3.py, data parsing & off-chain helper scripts) |
+
+---
+
