@@ -20,7 +20,7 @@ Focused on developing, testing, and deploying secure, gas-efficient smart contra
 | Domain | Technologies & Tools |
 | :--- | :--- |
 | **Smart Contracts** | Solidity, EVM Internals, Yul (Inline Assembly), OpenZeppelin, Chainlink |
-| **Testing & Tooling** | Foundry, Hardhat, Invariant/Fuzz Testing, Fork Testing |
+| **Testing & Tooling** | Foundry, Invariant/Fuzz Testing, Fork Testing |
 | **Infrastructure & RPC** | Git, Linux, Bash, Makefile, Alchemy / Infura RPCs, Etherscan Verification |
 | **Additional / Scripting** | Python (Web3.py, data parsing & off-chain helper scripts) |
 
